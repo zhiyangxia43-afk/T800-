@@ -28,7 +28,7 @@ def make_pd_controller(model, data):
 
 
 def main():
-    xml_path = Path(__file__).resolve().parent / "engineai_robotics_native_sdk/assets/resource/t800.xml"
+    xml_path = Path(__file__).resolve().parent / "assets/resource/t800.xml"
     model = mujoco.MjModel.from_xml_path(str(xml_path))
     data = mujoco.MjData(model)
     mujoco.mj_forward(model, data)

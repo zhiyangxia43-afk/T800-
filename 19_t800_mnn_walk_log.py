@@ -8,7 +8,7 @@ import mujoco.viewer
 import numpy as np
 import yaml
 
-ASSETS = Path(__file__).resolve().parent / "engineai_robotics_native_sdk/assets"
+ASSETS = Path(__file__).resolve().parent / "assets"
 CONFIG = ASSETS / "config/t800"
 FORWARD_SPEED = 0.5  # 目标前进速度，单位 m/s
 LOG_PERIOD = 0.1     # 仿真秒

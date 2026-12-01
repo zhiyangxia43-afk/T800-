@@ -32,7 +32,7 @@ def link_dimensions(model, link_id):
     return np.ptp(bounds, axis=0), "外观" if meshes else "碰撞"
 
 
-xml_path = Path(__file__).resolve().parent / "engineai_robotics_native_sdk/assets/resource/t800.xml"
+xml_path = Path(__file__).resolve().parent / "assets/resource/t800.xml"
 model = mujoco.MjModel.from_xml_path(str(xml_path))
 
 # LINK_BASE 和它的所有子部件都属于 T800。

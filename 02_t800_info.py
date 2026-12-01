@@ -2,7 +2,7 @@ from pathlib import Path
 
 import mujoco
 
-xml_path = Path(__file__).resolve().parent / "engineai_robotics_native_sdk/assets/resource/t800.xml"
+xml_path = Path(__file__).resolve().parent / "assets/resource/t800.xml"
 model = mujoco.MjModel.from_xml_path(str(xml_path))
 
 print(f"身体部件数量（含世界刚体 world）：{model.nbody}")
